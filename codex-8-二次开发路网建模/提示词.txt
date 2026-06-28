@@ -1,0 +1,3 @@
+python解释器路径："D:\Anaconda\envs\tess\python.exe"
+
+请你结合tessng的三个skill，在桌面上给出tessng二次开发代码，实现通过代码创建路段、连接段、发车点，创建一个交叉口

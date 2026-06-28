@@ -1,0 +1,1 @@
+本机安装有conda环境，其中tess环境为python3.6，装有tessng库，路网文件路径："C:\Users\Administrator\Desktop\教学视频案例-机动车交叉口.tess"，请你结合tessng的skills，使用tessng二次开发，进行单点信号控制优化及验证，你可以使用二次开发自行在路网上添加数据采集器、排队计数器、行程时间检测器，然后对比优化前和优化后的数据，并将优化、验证过程写入md文档

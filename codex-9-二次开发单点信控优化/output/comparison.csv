@@ -1,0 +1,5 @@
+phase_id,phase_label,baseline_flow_vphpl,optimized_flow_vphpl,baseline_avg_queue_m,optimized_avg_queue_m,baseline_max_queue_m,optimized_max_queue_m,baseline_avg_travel_s,optimized_avg_travel_s,baseline_avg_delay_s,optimized_avg_delay_s,queue_change_m,travel_change_s,delay_change_s
+5,东西直行,258.81,262.29,12.87,9.16,78.43,60.62,53.32,47.19,42.4,36.27,-3.71,-6.13,-6.12
+6,东西左转,266.12,266.52,15.27,8.41,102.48,61.17,61.8,45.33,51.06,34.57,-6.86,-16.47,-16.49
+7,南北直行,253.59,253.59,16.51,8.17,76.3,52.83,65.53,46.65,54.68,35.8,-8.35,-18.88,-18.88
+8,南北左转,212.32,218.29,34.17,6.95,171.21,46.61,114.85,44.16,104.29,33.55,-27.21,-70.69,-70.73

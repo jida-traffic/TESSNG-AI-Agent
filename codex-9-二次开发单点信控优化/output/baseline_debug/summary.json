@@ -1,0 +1,43 @@
+{
+  "scenario": "baseline_debug",
+  "signal_plan_id": 1,
+  "cycle_time": 150,
+  "phase_summary": {
+    "5": {
+      "phase_label": "东西直行",
+      "lane_count": 8,
+      "hourly_flow_vphpl": 258.8121546961326,
+      "avg_queue_length_m": 12.866390718255888,
+      "max_queue_length_m": 78.42708567993148,
+      "avg_travel_time_s": 53.31712259371834,
+      "avg_delay_s": 42.39954797678379
+    },
+    "6": {
+      "phase_label": "东西左转",
+      "lane_count": 5,
+      "hourly_flow_vphpl": 266.121546961326,
+      "avg_queue_length_m": 15.271868645891287,
+      "max_queue_length_m": 102.48012503603225,
+      "avg_travel_time_s": 61.796692913385826,
+      "avg_delay_s": 51.059996352953625
+    },
+    "7": {
+      "phase_label": "南北直行",
+      "lane_count": 6,
+      "hourly_flow_vphpl": 253.59116022099448,
+      "avg_queue_length_m": 16.511336454205473,
+      "max_queue_length_m": 76.29809011222521,
+      "avg_travel_time_s": 65.53285907859077,
+      "avg_delay_s": 54.67680438893235
+    },
+    "8": {
+      "phase_label": "南北左转",
+      "lane_count": 4,
+      "hourly_flow_vphpl": 212.32044198895028,
+      "avg_queue_length_m": 34.16758170743276,
+      "max_queue_length_m": 171.2104530929629,
+      "avg_travel_time_s": 114.84879518072287,
+      "avg_delay_s": 104.28542793571805
+    }
+  }
+}

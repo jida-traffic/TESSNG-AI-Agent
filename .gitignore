@@ -1,0 +1,39 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local secrets and machine-specific config
+.env
+.env.*
+!.env.example
+
+# Logs and temporary runtime files
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Jupyter / notebook checkpoints
+.ipynb_checkpoints/
+
+# Keep prompts and TESSNG case networks trackable
+!提示词.txt
+!*.tess

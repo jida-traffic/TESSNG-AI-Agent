@@ -1,0 +1,2 @@
+具有AI功能的TESS NG 安装目录在：D:\TESSNG\V5.0.0，路网文件路径在："C:\Users\Administrator\Desktop\上海南北高架仿真路网.tess"
+请你结合tessng的三个skills，使用TESSNG AI CLI或MCP，在给定路网上操作，在合适的位置添加行程时间检测器，并在主线道路上每隔100m，在断面的各车道上添加数据采集器。

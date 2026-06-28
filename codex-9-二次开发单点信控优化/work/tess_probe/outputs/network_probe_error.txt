@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\Codex\2026-06-27\c-users-administrator-desktop-tess\work\tess_probe\ProbeNet.py", line 43, in afterLoadNet
+    "id": lane.id(),
+RuntimeError: Internal C++ object (Tessng.ILane) already deleted.

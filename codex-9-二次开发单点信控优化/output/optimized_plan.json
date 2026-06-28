@@ -1,0 +1,44 @@
+{
+  "cycle_time": 100,
+  "capacity": 1400,
+  "phase_plan": {
+    "5": {
+      "phase_id": 5,
+      "phase_label": "东西直行",
+      "start_time": 0,
+      "green_interval": 22,
+      "yellow_interval": 3,
+      "all_red_interval": 0
+    },
+    "6": {
+      "phase_id": 6,
+      "phase_label": "东西左转",
+      "start_time": 25,
+      "green_interval": 23,
+      "yellow_interval": 3,
+      "all_red_interval": 0
+    },
+    "7": {
+      "phase_id": 7,
+      "phase_label": "南北直行",
+      "start_time": 51,
+      "green_interval": 22,
+      "yellow_interval": 3,
+      "all_red_interval": 0
+    },
+    "8": {
+      "phase_id": 8,
+      "phase_label": "南北左转",
+      "start_time": 76,
+      "green_interval": 21,
+      "yellow_interval": 3,
+      "all_red_interval": 0
+    }
+  },
+  "phase_flow_vphpl": {
+    "5": 258.8121546961326,
+    "6": 266.121546961326,
+    "7": 253.59116022099448,
+    "8": 212.32044198895028
+  }
+}

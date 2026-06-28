@@ -1,0 +1,2 @@
+具有AI功能的TESS NG 安装目录在：D:\TESSNG\V5.0.0，路网文件路径在："C:\Users\Administrator\Desktop\单点交叉口.tess"
+请你结合tessng的三个skills，使用TESS NG AI 的CLI或MCP，在这个路网上添加信控系统，包括：信号机、信控方案、信号相位、信号灯头。你可以参考已有案例中信控方案的设置，以及信号灯头的放置位置。
